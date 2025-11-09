@@ -1,0 +1,14 @@
+C:\Users\User\Проекты\zoller_balluf\bin\Debug\net9.0\zoller_balluf.exe
+C:\Users\User\Проекты\zoller_balluf\bin\Debug\net9.0\zoller_balluf.deps.json
+C:\Users\User\Проекты\zoller_balluf\bin\Debug\net9.0\zoller_balluf.runtimeconfig.json
+C:\Users\User\Проекты\zoller_balluf\bin\Debug\net9.0\zoller_balluf.dll
+C:\Users\User\Проекты\zoller_balluf\bin\Debug\net9.0\zoller_balluf.pdb
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\zoller_balluf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\zoller_balluf.AssemblyInfoInputs.cache
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\zoller_balluf.AssemblyInfo.cs
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\zoller_balluf.csproj.CoreCompileInputs.cache
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\zoller_balluf.dll
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\refint\zoller_balluf.dll
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\zoller_balluf.pdb
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\zoller_balluf.genruntimeconfig.cache
+C:\Users\User\Проекты\zoller_balluf\obj\Debug\net9.0\ref\zoller_balluf.dll
